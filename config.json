@@ -1,0 +1,7 @@
+{
+  "stockfish_example_paths": [
+    "/usr/bin/stockfish",
+    "C:\\stockfish\\stockfish.exe"
+  ],
+  "notes": "If you want drag-and-drop, install an optional frontend component; see README."
+}
